@@ -3421,17 +3421,17 @@ footer {
           <p>librosa 비트 분석으로 연주 클립과 음원을 자동 합성하고 전환효과·조명 효과를 비트에 스냅하는 영상 생성기.</p>
         </div>
 
-        <!-- App 7: 할배 도사 AI 사주 상담소 (Live Web App) -->
-        <div class="app-card" onclick="openAppModal(this)" data-service-type="AI 실무 강연 및 맞춤 워크숍" data-live-url="https://lastdosa-pwp6zrt7oymscwvdtshgrt.streamlit.app">
+        <!-- App 7: JASON KINGDOM 만세력 · 사주 · 토정비결 (Free PWA) -->
+        <div class="app-card" onclick="openAppModal(this)" data-service-type="반응형 홈페이지 빌드 및 비즈니스 실체화" data-live-url="https://jasonkingdom.com/manse/" data-free="1">
           <div class="app-card-badges">
             <span></span>
-            <span class="app-badge-lock">🔒 로그인 필요</span>
+            <span class="app-badge-lock">🆓 무료 · 가입 없음</span>
           </div>
           <div class="app-icon">
-            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8 12h8M12 8v8"/></svg>
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a10 10 0 0 1 0 20M12 2a5 5 0 0 0 0 10a5 5 0 0 1 0 10"/><circle cx="12" cy="7" r="1"/><circle cx="12" cy="17" r="1"/></svg>
           </div>
-          <h4>할배 도사 AI 사주 상담소</h4>
-          <p>인공지능 사주 분석 및 점괘 풀이를 즉석에서 받아보는 streamlit 기반 맞춤형 도사 웹앱 서비스.</p>
+          <h4>JASON 만세력 · 사주 · 토정비결</h4>
+          <p>천문 계산으로 분 단위까지 맞춘 사주팔자·대운과 토정비결 144괘 원문 + 열두 달 우리말 풀이, 궁합까지. 생년월일은 서버로 가지 않고 내 휴대폰 안에서만 계산되며, 홈 화면에 앱으로 설치할 수 있습니다.</p>
         </div>
 
         <!-- App 8: 실시간 이미지 캐릭터 변신기 (Live Web App) -->
@@ -4613,11 +4613,19 @@ function openAppModal(cardEl) {
   document.getElementById('appModalDesc').textContent = desc;
 
   const loggedIn = isUserLoggedIn();
+  const isFree = card.getAttribute('data-free') === '1';
 
   if (selectedLiveUrl) {
     appModalLiveBtn.style.display = 'block';
     
-    if (loggedIn) {
+    if (isFree) {
+      // Free app: open for everyone, no login
+      appModalLockNotice.style.display = 'none';
+      appModalLiveBtn.innerHTML = '🔮 무료로 바로 열기 (가입 없음) →';
+      appModalLiveBtn.onclick = () => {
+        window.open(selectedLiveUrl, '_blank', 'noopener');
+      };
+    } else if (loggedIn) {
       // Logged in: Unlock live execution
       appModalLockNotice.style.display = 'none';
       appModalLiveBtn.innerHTML = '👑 [회원 인증 완료] 실제 웹앱 작동해보기 →';
