@@ -10,7 +10,7 @@
 <meta property="og:type" content="profile">
 <meta property="og:title" content="작가 김재성 (Jason Kim) · 지은 책 3권">
 <meta property="og:description" content="일흔을 바라보는 나이에 AI를 독학해 책 세 권을 낸 작가 김재성의 소개와 지은 책">
-<meta property="og:image" content="https://jasonkingdom.com/assets/jason-rep.jpg">
+<meta property="og:image" content="https://jasonkingdom.com/assets/books-3.jpg">
 <meta property="og:url" content="https://jasonkingdom.com/author.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -31,7 +31,7 @@
     "birthDate": "1958",
     "jobTitle": "작가 · JASON KINGDOM STUDIO 대표",
     "description": "1958년 개띠. 2024년 1월 음악 AI 수노로 AI에 입문해 노래·뮤직비디오·앱·홈페이지를 독학으로 만들고, AI 입문서 세 권을 쓴 작가.",
-    "image": "https://jasonkingdom.com/assets/jason-rep.jpg",
+    "image": "https://jasonkingdom.com/assets/author-profile.jpg",
     "email": "contact@jasonkingdom.com",
     "url": "https://jasonkingdom.com/author.html",
     "worksFor": {"@type": "Organization", "name": "JASON KINGDOM STUDIO", "url": "https://jasonkingdom.com/"},
@@ -62,7 +62,7 @@ a{color:var(--light)}
 .top a.back{font-size:14px;text-decoration:none;color:var(--text);border:1px solid var(--bd);border-radius:999px;padding:5px 12px}
 .wrap{max-width:860px;margin:0 auto;padding:0 16px}
 .hero{padding:40px 0 20px;display:grid;grid-template-columns:200px 1fr;gap:28px;align-items:center}
-.hero img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:50%;border:2px solid var(--bdh);box-shadow:0 0 35px rgba(212,175,55,.2)}
+.hero img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:center 30%;border-radius:50%;border:2px solid var(--bdh);box-shadow:0 0 35px rgba(212,175,55,.2)}
 .badge{display:inline-block;background:linear-gradient(135deg,#D4AF37,#F3E5AB);color:#000;font-weight:800;font-size:13px;border-radius:999px;padding:4px 14px;margin-bottom:10px}
 h1{font-family:'Noto Serif KR',serif;font-weight:800;font-size:clamp(30px,7vw,44px);line-height:1.25;margin:0 0 6px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 .en{font-family:'Fraunces',serif;color:var(--dim);font-size:18px;margin:0 0 10px}
@@ -70,6 +70,7 @@ h1{font-family:'Noto Serif KR',serif;font-weight:800;font-size:clamp(30px,7vw,44
 section{padding:30px 0 6px}
 h2{font-family:'Noto Serif KR',serif;font-size:24px;margin:0 0 12px;color:var(--primary)}
 .bio p{color:var(--muted);margin:0 0 12px}
+.books-banner{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--bd);margin:0 0 18px}
 .books{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
 .book{background:var(--bg-2);border:1px solid var(--bd);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
 .book:hover{border-color:var(--bdh)}
@@ -97,7 +98,7 @@ footer{padding:40px 0 50px;text-align:center;color:var(--dim);font-size:14px}
 <main class="wrap">
   <!-- 작가 소개 머리 -->
   <div class="hero">
-    <img src="assets/jason-rep.jpg" alt="작가 김재성(Jason Kim)">
+    <img src="assets/author-profile.jpg" alt="작가 김재성(Jason Kim) 프로필 사진">
     <div>
       <span class="badge">✍️ 작가 · 지은 책 3권</span>
       <h1>김재성</h1>
@@ -117,6 +118,8 @@ footer{padding:40px 0 50px;text-align:center;color:var(--dim);font-size:14px}
   <!-- 지은 책 -->
   <section>
     <h2>지은 책</h2>
+    <!-- 책 세 권 나란히 (블로그 작가 소개 글과 같은 이미지) -->
+    <img class="books-banner" src="assets/books-3.jpg" alt="김재성 지은 책 세 권: 좌충우돌 할배의 AI 생존기, 프롬프트 마스터, 58년 멍멍이가 AI한테 홀리다">
     <div class="books">
       <article class="book">
         <img src="book-cover-58dog.jpg" alt="58년 멍멍이가 AI한테 홀리다 표지" loading="lazy">
