@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://jasonkingdom.com/sitemap.xml
+
+#DaumWebMasterTool:c314fbbde78222b9b321125ae878cc9aa6af93ef82fa207627932f17f9460d0e:gF204Is8/X13k/s8CuODvQ==
